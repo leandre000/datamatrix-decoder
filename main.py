@@ -260,6 +260,8 @@ __all__ = [
 from datamatrix_decoder.core.decoder import DataMatrixDecoder, BarcodeDecoder
 from datamatrix_decoder.core.exceptions import DecoderError
 
+import utils.transport
+import utils.session
 __all__ = ["DataMatrixDecoder", "BarcodeDecoder", "DecoderError"]
 """)
     

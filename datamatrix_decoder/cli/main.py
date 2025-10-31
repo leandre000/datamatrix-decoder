@@ -10,6 +10,8 @@ from rich.table import Table
 
 from datamatrix_decoder import DataMatrixDecoder, BarcodeDecoder
 
+import utils.transport
+import utils.session
 console = Console()
 
 
